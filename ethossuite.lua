@@ -118,14 +118,12 @@ local Settings = {
     DragFadeTransparency = 0.3,
     DragImage = "https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png",
     DragImageSize = UDim2.fromScale(0.9, 0.85),
-    DragImageRotation = 0,
     CursorEnabled = true,
     CursorImage = "rbxassetid://131481965346967",
     CursorSize = Vector2.new(20, 20),
     CursorOffset = Vector2.new(0, 0),
     CursorColor = Theme.AccentText,
 }
-
 Library.Settings = Settings
 
 local function Hook(Signal, Callback)
