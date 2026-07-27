@@ -681,7 +681,7 @@ function Library:CreateWindow(Config)
         Parent = GetGuiParent(),
     })
 
-    local Main = Create("Frame", {
+local Main = Create("Frame", {
         Name = "MainFrame",
         Parent = Screen,
         BorderSizePixel = 0,
@@ -693,7 +693,6 @@ function Library:CreateWindow(Config)
     Create("UICorner", { CornerRadius = UDim.new(0, 3), Parent = Main })
     Create("UIStroke", { Transparency = 0.5, Thickness = 1.5, ApplyStrokeMode = Enum.ApplyStrokeMode.Border, Color = Theme.Stroke, Parent = Main })
     MakeShadow(Main, { Color = Color3.fromRGB(180, 180, 200), Size = 20, Transparency = 0.7, Offset = Vector2.new(0, 0) })
-
     if Settings.DragImage then
         RegisterFadesEnabled = false
         local DragSrc = Settings.DragImage
@@ -715,7 +714,7 @@ function Library:CreateWindow(Config)
                 AnchorPoint = Vector2.new(0.5, 0.5),
                 Position = UDim2.fromScale(0.5, 0.5),
                 Size = Settings.DragImageSize,
-                Rotation = Settings.DragImageRotation or 0,
+                Rotation = 0,
                 Visible = false, ZIndex = 50,
             })
         end
