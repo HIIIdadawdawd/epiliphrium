@@ -698,7 +698,7 @@ function Library:CreateWindow(Config)
         RegisterFadesEnabled = false
         local DragSrc = Settings.DragImage
         if type(DragSrc) == "string" and DragSrc:match("^https?://") then
-            local DragFile = "ZeroHub/drag_image_v2.png"
+            local DragFile = "ZeroHub/drag_image_v2.webp"
             pcall(function()
                 if not isfile(DragFile) then
                     writefile(DragFile, game:HttpGet(DragSrc))
